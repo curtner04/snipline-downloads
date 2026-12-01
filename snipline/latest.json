@@ -1,8 +1,8 @@
 {
     "Schema":  1,
     "App":  "SN",
-    "Version":  "1.7.0",
-    "DownloadUrl":  "https://github.com/curtner04/snipline-downloads/releases/download/snipline-1.7.0-54473e3a85231a36/SN-Setup.exe",
-    "SHA256":  "54473e3a85231a36eec829873e36cd7d3aa1009bf583a67a40e87e0009d8d4e8",
-    "Bytes":  2439653
+    "Version":  "1.8.0",
+    "DownloadUrl":  "https://github.com/curtner04/snipline-downloads/releases/download/snipline-1.8.0-9c93761d9ec7cadb/SN-Setup.exe",
+    "SHA256":  "9c93761d9ec7cadbe2e23acba4dca87b3f9c48764b9a26f48e3f9998f36a1bcc",
+    "Bytes":  2458583
 }
